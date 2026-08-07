@@ -8,7 +8,7 @@ The current approved story material is maintained in:
 - `Sequence_Outline.md`
 - `Scene_Ledger.md`
 
-This file is reserved for screenplay pages as scenes are drafted. It must follow `01_Hard_Canon.md` and `02_Structural_Canon.md`.
+This file must follow `01_Hard_Canon.md`, `02_Structural_Canon.md`, and the current Scene Ledger.
 
 ---
 
@@ -20,19 +20,19 @@ A road designed to connect somewhere to somewhere narrows until it no longer see
 
 A late-model car follows it anyway.
 
-Inside are TWO MEN who have known each other long enough to disagree without needing to establish why.
+Behind the wheel is **RICHARD “RICK” HALE, 51**, financially comfortable and visibly less comfortable with where the road is taking them.
 
-The DRIVER, 51, financially comfortable and visibly less comfortable with where the road is taking them, checks a navigation screen that has stopped being useful.
+In the passenger seat, **GABRIEL “GABE” MORALES, 45**, visiting, sharper-eyed and considerably less worried, watches the mountains ahead.
 
-His FRIEND, 45, visiting, sharper-eyed and considerably less worried, looks through the windshield at the mountains ahead.
+They have known each other long enough to disagree without needing to establish why.
 
 The navigation display redraws the same route.
 
 Then redraws it again.
 
-The Driver notices.
+Rick notices.
 
-The Friend notices him noticing.
+Gabe notices him noticing.
 
 Neither says anything yet.
 
@@ -48,9 +48,9 @@ Not a cabin. Not a resort.
 
 Stone. Glass. Monumental symmetry. Baroque detail cut into Brutalist mass.
 
-The Driver slows.
+Rick slows.
 
-The Friend leans forward.
+Gabe leans forward.
 
 There is no gate.
 
@@ -66,13 +66,13 @@ And from this distance, no door.
 
 Silence measured in millions of dollars.
 
-ADRIAN VOSS stands beside a wall of glass overlooking the opposite side of the mountain.
+**ADRIAN VOSS** stands beside a wall of glass overlooking the opposite side of the mountain.
 
-MARCUS, his oldest friend, is halfway through a sentence when Adrian's attention shifts—not toward a screen, speaker, or phone.
+**MARCUS**, his oldest friend, is halfway through a sentence when Adrian’s attention shifts—not toward a screen, speaker, or phone.
 
 A voice exists only for him.
 
-**THE ARCHITECT'S LEDGER (NEURAL)**
+**THE ARCHITECT’S LEDGER (NEURAL)**
 Unauthorized human presence detected.
 
 Adrian does not move.
@@ -92,7 +92,7 @@ We have visitors.
 Marcus glances around the enormous empty room.
 
 **MARCUS**
-You don't have visitors.
+You don’t have visitors.
 
 Adrian finally looks at him.
 
@@ -101,4 +101,4 @@ Exactly.
 
 ---
 
-*Continue from Scene Ledger after canon review.*
+**Next drafting point:** Return to Scene 1 and expand continuously through Scene 15 using `Scene_Ledger.md` as the Act I authority. Do not skip ahead to polish later acts before Act I is complete.
