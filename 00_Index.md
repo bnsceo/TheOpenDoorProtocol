@@ -20,8 +20,8 @@
 
 - [Adrian Voss](03_Character_Bibles/Adrian_Voss.md)
 - [Marcus](03_Character_Bibles/Marcus.md)
-- [Discoverer A — 51](03_Character_Bibles/Discoverer_A_51.md)
-- [Discoverer B — 45](03_Character_Bibles/Discoverer_B_45.md)
+- [Richard “Rick” Hale](03_Character_Bibles/Richard_Rick_Hale.md)
+- [Gabriel “Gabe” Morales](03_Character_Bibles/Gabriel_Gabe_Morales.md)
 
 ## World
 
@@ -51,7 +51,7 @@
 
 - [Feature Treatment](09_Screenplay/Feature_Treatment.md)
 - [Sequence Outline](09_Screenplay/Sequence_Outline.md)
-- [Scene Ledger](09_Screenplay/Scene_Ledger.md)
+- [Scene Ledger / Film 1 Master Blueprint](09_Screenplay/Scene_Ledger.md)
 - [Screenplay Draft](09_Screenplay/Screenplay_Draft.md)
 
 ## Archive
