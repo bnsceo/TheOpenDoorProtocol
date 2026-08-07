@@ -1,46 +1,102 @@
 # Sequence Outline — Film One
 
-## Sequence 1 — Wrong Turn
-Introduce the two discoverers through ordinary tension, humor, and disagreement. Navigation breaks down. Remote landscape. First glimpse of Prototype One.
+**Working title:** *The Open Door Protocol*
 
-## Sequence 2 — The House With No Door
-They investigate from outside. The residence appears simultaneously exposed and inaccessible. A plausible retreat remains available, but curiosity wins.
+**Primary civilian discoverers:** Richard “Rick” Hale, 51, and Gabriel “Gabe” Morales, 45.
 
-## Sequence 3 — Unauthorized Presence
-Cut inside to Adrian and Marcus. The Architect's Ledger silently informs Adrian of the visitors. The contrast between calm interiors and external trespass establishes the House's confidence.
+**Blueprint:** 50 scenes. The sequence structure below controls pacing and revelation order; the detailed scene authority is `Scene_Ledger.md`.
 
-## Sequence 4 — Threshold
-The discoverers gain entry or cross a boundary they mistake for entry. The House begins observation and subtle control rather than immediate confrontation.
+---
 
-## Sequence 5 — The Building Responds
-Phones, routes, doors, sound, and environmental cues reveal active intelligence. The men stop thinking they have found an empty mansion.
+## ACT I — DISCOVERY AND THRESHOLD
 
-## Sequence 6 — Adrian's Problem
-Adrian and Marcus debate containment. Marcus argues for the obvious civilian explanation. Adrian tests his authority and discovers that Protocol-bound restrictions are active.
+### Sequence 1 — Wrong Turn — Scenes 1–4
+Rick and Gabe are introduced through ordinary friendship, irritation, and midlife tension. Navigation becomes unreliable on an increasingly remote mountain road. A wrong turn produces the impossible first view of Prototype One.
 
-## Sequence 7 — Contact
-The outsiders and occupants finally confront one another. The power imbalance is severe, but Adrian cannot simply erase the situation.
+**Sequence turn:** They should leave. Instead, they stop.
 
-## Sequence 8 — The Directorate
-The smallest possible explanation expands the world. Prototype One is a Directorate facility, not merely a residence.
+### Sequence 2 — The House With No Door — Scenes 5–8
+They approach on foot and inspect the property. The residence appears absurdly exposed for something so valuable: no conventional gate, visible cameras, guards, staff, or obvious entrance. Gabe treats the contradictions as a puzzle; Rick sees legal and practical danger.
 
-## Sequence 9 — Deeper Event
-A technical state change in the facility transforms the outsiders from a contained inconvenience into participants in a larger emergency or procedural necessity.
+**Sequence turn:** They cross the first boundary they cannot clearly identify as a boundary.
 
-## Sequence 10 — Descent
-Luxury disappears floor by floor. The group passes into Brutalist research and containment modules. Marcus pressures Adrian for the truth.
+### Sequence 3 — Unauthorized Presence — Scenes 9–12
+Inside, Adrian Voss and Marcus are established before the intrusion dominates the room. The Architect’s Ledger informs Adrian through his neural link that two unauthorized humans are present. The House already knows more about Rick and Gabe than the men know about the House.
 
-## Sequence 11 — The House Is Not the Secret
-The Architect's Ledger demonstrates again that Adrian's authority is bounded. The Protocol is named before it is fully explained.
+**Sequence turn:** Adrian decides to observe before confronting them.
 
-## Sequence 12 — Reality Architecture
-Adrian explains what the Protocol is not, then what the Directorate believes it is. The outsiders struggle to reconcile the explanation with what they have experienced.
+### Sequence 4 — Threshold — Scenes 13–15
+Rick and Gabe discover what appears to be a route inside. The transition is too easy. Only after they cross does the architecture quietly remove the assumptions that would let them retrace their steps.
 
-## Sequence 13 — Level -100
-Arrival at the Vault. Vacuum-isolated sphere, ultra-cold infrastructure, and the Quantum Module establish physical scale and engineered reality.
+**ACT I BREAK:** They are inside Prototype One, and the House has begun managing the encounter.
 
-## Sequence 14 — Anomaly
-`PROTOCOL ANOMALY DETECTED.` The characters attempt to determine meaning and scope.
+---
 
-## Sequence 15 — Acceptance
-The system resolves into a new state: `PROTOCOL ANOMALY ACCEPTED.` End Film One.
+## ACT II-A — THE HOUSE RESPONDS
+
+### Sequence 5 — The Building Responds — Scenes 16–19
+Phones fail selectively, corridors alter available choices, sound arrives from impossible directions, and the men realize the environment is actively evaluating them. The response remains controlled rather than openly violent.
+
+**Sequence turn:** Rick finally accepts that “empty mansion” is no longer a plausible explanation.
+
+### Sequence 6 — Adrian’s Problem — Scenes 20–22
+Adrian and Marcus debate what to do. Marcus argues that two lost civilians can be contained, questioned, and released. Adrian discovers that the Ledger will not authorize every response he expects, establishing that the House protects the Protocol from Adrian as well as protecting Adrian.
+
+**Sequence turn:** Adrian is forced to meet the problem rather than simply command it away.
+
+### Sequence 7 — Contact — Scenes 23–26
+The four men finally meet. Rick wants a clean exit. Gabe wants an explanation. Marcus tries to normalize the situation. Adrian’s controlled authority only makes the contradictions more obvious.
+
+**Sequence turn:** The House prevents the simple civilian resolution Adrian proposes.
+
+### Sequence 8 — The Directorate — Scenes 27–29
+Adrian gives the smallest explanation possible: Prototype One is not merely his home; it belongs to a deeper institutional architecture. The Directorate is named. The civilians understand that law, wealth, and ordinary political authority may not apply cleanly here.
+
+**MIDPOINT:** A contained trespass becomes exposure to an institution that should not exist.
+
+---
+
+## ACT II-B — DESCENT
+
+### Sequence 9 — Deeper Event — Scenes 30–33
+A facility state change occurs independently of the trespass. Systems that had been treating Rick and Gabe as a security problem begin treating all four men as variables inside a larger event. Surface-level containment is no longer sufficient.
+
+**Sequence turn:** The House directs them downward.
+
+### Sequence 10 — Descent — Scenes 34–37
+Luxury disappears floor by floor. Baroque, Beaux-Arts, glass, and residential calm give way to Brutalist modules, research architecture, and infrastructure whose scale reveals that the mansion is only the visible cap of something much larger.
+
+**Sequence turn:** Marcus realizes Adrian has hidden the true scale of Prototype One even from him.
+
+### Sequence 11 — The House Is Not the Secret — Scenes 38–40
+Adrian attempts to override the Ledger and fails. The Protocol is named. The civilians realize the extraordinary AI-controlled facility is only the containment and interface layer around a deeper phenomenon.
+
+**Sequence turn:** The question changes from “What is this house?” to “What is the Protocol?”
+
+### Sequence 12 — Reality Architecture — Scenes 41–43
+Adrian explains what the Protocol is not: not God, not a spirit, not a conventional AI, not something with wants. He then states the Directorate’s working interpretation: a captured copy or encoded architecture of reality itself. Fragmentary origin references include experimental lasers, altered-state research, mathematical structures, and error-correcting-code analogies.
+
+**Sequence turn:** Gabe recognizes that Adrian believes the explanation literally.
+
+---
+
+## ACT III — THE VAULT
+
+### Sequence 13 — Level -100 — Scenes 44–46
+The group reaches the deepest accessible level. The Vault is a vacuum-isolated sphere around ultra-cold infrastructure and the Quantum Module. Physical engineering replaces philosophical abstraction.
+
+**Sequence turn:** Rick sees that the impossible claim has an enormous real machine built around it.
+
+### Sequence 14 — Anomaly — Scenes 47–49
+A Protocol anomaly is detected. Nobody immediately knows whether the anomaly is local, informational, physical, or global. Adrian’s authority narrows further as the Ledger prioritizes preservation rules.
+
+**Sequence turn:** The system stops asking for human interpretation.
+
+### Sequence 15 — Acceptance — Scene 50
+The facility resolves into a new state:
+
+`PROTOCOL ANOMALY ACCEPTED.`
+
+The wording is more disturbing than an alarm because it implies the system has incorporated the impossible rather than corrected it.
+
+**END FILM ONE.**
