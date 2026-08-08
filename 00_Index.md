@@ -21,7 +21,7 @@
 - [Adrian Voss](03_Character_Bibles/Adrian_Voss.md)
 - [Marcus](03_Character_Bibles/Marcus.md)
 - [Richard “Rick” Hale](03_Character_Bibles/Richard_Rick_Hale.md)
-- [Gabriel “Gabe” Morales](03_Character_Bibles/Gabriel_Gabe_Morales.md)
+- [Sebastián “Sebas” Morales](03_Character_Bibles/Sebastian_Sebas_Morales.md)
 
 ## World
 
