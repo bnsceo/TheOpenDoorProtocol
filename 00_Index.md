@@ -52,7 +52,8 @@
 - [Feature Treatment](09_Screenplay/Feature_Treatment.md)
 - [Sequence Outline](09_Screenplay/Sequence_Outline.md)
 - [Scene Ledger / Film 1 Master Blueprint](09_Screenplay/Scene_Ledger.md)
-- [Screenplay Draft](09_Screenplay/Screenplay_Draft.md)
+- [Screenplay Draft — Scenes 1–29](09_Screenplay/Screenplay_Draft.md)
+- [Act II-B Draft — Scenes 30–43](09_Screenplay/Act_II-B_Draft.md)
 
 ## Archive
 
