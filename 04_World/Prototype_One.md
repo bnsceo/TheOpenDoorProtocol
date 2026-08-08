@@ -37,7 +37,7 @@ After approximately Level -50, ordinary occupied infrastructure becomes sparse. 
 The 30-mile staff tunnel is a separate horizontal circulation system and does not intersect or expose the deep Level -100 descent.
 
 ## Relationship to Adrian
-Adrian resides here and has privileged authority, but Protocol-bound rules can supersede his commands.
+Adrian resides here and has privileged authority, but Protocol-bound rules can supersede his commands — meaning the House can refuse, warn, withhold cooperation, or go silent when a command conflicts with those rules. This is the authority to not comply, never the authority to physically or systemically compel Adrian. See `The_Architects_Ledger.md` for the full boundary.
 
 Physically, however, **Adrian has access to every part of Prototype One and is the only human who knows the complete architecture**. He knows every concealed doorway, hidden passage, crossover corridor, private elevator, service route, emergency path, and connection between the residential and Directorate domains.
 
