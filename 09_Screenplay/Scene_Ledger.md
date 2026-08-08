@@ -1,99 +1,97 @@
 # Scene Ledger — Film 1 Master Blueprint
 
-**Status:** Working structural authority beneath Hard Canon and Structural Canon.
+**Status:** Canon-reconciled structural authority beneath Hard Canon and Structural Canon.
 
 **Primary civilians:** Richard “Rick” Hale, 51, and Alberto “Beto” Morales, 45.
 
-This ledger is designed to support a straight-through screenplay draft. Each scene has a location, dramatic purpose, conflict, reveal, and exit beat. Working details can change; Hard Canon and Structural beats cannot be removed casually.
-
----
+## Locked Continuity Applied
+- Prototype One is carved/integrated into the mountain.
+- The visible residential estate is roughly 20% of the complete complex.
+- Surface estate includes nature, pools, courts, water, guest areas, garages/cars and unlimited-resource amenities.
+- Major negative level numbers are sector/depth markers among many intermediate levels.
+- Minimal staff are compartmentalized and do not know about the Protocol.
+- Staff arrive through a separate ~30-mile tunnel at Level -30 and do not normally see the residence.
+- Adrian alone among humans knows every physical route, hidden doorway and passage.
+- Adrian's complete physical access is separate from the Ledger's authority to enforce Protocol rules.
+- Below ~-50 is a vast sparse geological gap before the Level -100 Vault approximately one mile below.
+- La Doña remains in Film One continuity; her exact role/clearance remains deliberately unlocked.
 
 ## ACT I — DISCOVERY AND THRESHOLD
 
-| # | Location | Characters | Purpose / Conflict / Reveal / Exit Beat |
+| # | Location | Characters | Purpose / Exit Beat |
 |---|---|---|---|
-| 1 | Mountain road — car | Rick, Beto | Reestablish longtime friendship through casual argument. Rick wants the planned route; Beto jokes about Rick’s need for control. **Exit:** navigation redraws the same route twice. |
-| 2 | Mountain road — deeper range | Rick, Beto | The road becomes less plausible as a public route. Rick notices loss of service; Beto treats it as an inconvenience. **Reveal:** navigation still claims they are correct. **Exit:** pavement narrows. |
-| 3 | Fork / unmarked turn | Rick, Beto | They choose between backtracking and following the navigation instruction. Rick resists; Beto argues they are already committed. **Exit:** they take the wrong branch. |
-| 4 | Mountain bend / overlook | Rick, Beto | First visual reveal of Prototype One across the valley. Architecture is enormous, isolated, and materially impossible to ignore. **Exit:** Rick stops the car. |
-| 5 | Roadside overlook | Rick, Beto | They debate what the structure is: estate, resort, compound, abandoned development. **Conflict:** Rick wants a photo and departure; Beto wants a closer look. **Exit:** Beto spots a possible access path. |
-| 6 | Approach trail / service road | Rick, Beto | Their curiosity becomes physical commitment. The route appears maintained but carries no normal signage or security infrastructure. **Reveal:** no tire tracks, staff traffic, or conventional perimeter. **Exit:** they continue on foot. |
-| 7 | Prototype One exterior | Rick, Beto | Establish the mansion’s scale and the contradiction of extraordinary value with almost no visible security. **Conflict:** Rick calls it trespassing; Beto argues they have not crossed a marked line. **Exit:** they circle the structure. |
-| 8 | Exterior facade / terrace | Rick, Beto | Search for a visible front door, bell, camera, gate, or owner contact. None behaves like a normal residence. **Reveal:** the house seems intentionally open and inaccessible at once. **Exit:** Beto sees a gap/transition in the architecture. |
-| 9 | Prototype One — Level 0 | Adrian, Marcus | Introduce Adrian and Marcus in ordinary private conversation before the incident takes over. Establish history and comfort between them. **Exit:** Adrian’s attention shifts to the neural channel. |
-| 10 | Neural interface / Level 0 | Adrian, Ledger | `Unauthorized human presence detected.` Adrian receives identity-level environmental assessment without consulting a screen. **Exit:** he asks the Ledger for classification. |
-| 11 | Level 0 | Adrian, Marcus | Marcus realizes something is wrong. Adrian tells him there are two civilians outside. **Conflict:** Marcus asks how anyone got there. **Exit:** Adrian says they did not “get in” yet. |
-| 12 | House systems / exterior intercut | Adrian, Marcus, Rick, Beto | The House observes gait, voice, devices, biometrics, and route without revealing itself. **Reveal:** the men are ordinary civilians, not an attack team. **Exit:** Adrian orders observation only. |
-| 13 | Exterior transition | Rick, Beto | Beto tests what looks like an architectural seam rather than a door. It yields or opens without conventional mechanism. **Conflict:** Rick says this is the point to leave. **Exit:** Beto steps across. |
-| 14 | Threshold / interior edge | Rick, Beto | Rick follows to keep Beto from wandering alone. The interior feels residential, immaculate, occupied, yet silent. **Reveal:** no alarm sounds. **Exit:** the opening behind them is no longer visually obvious. |
-| 15 | Level 0 circulation | Rick, Beto | They attempt to retrace three steps and cannot identify the exact threshold they used. **Conflict:** Beto says they are disoriented; Rick says the architecture changed. **ACT I BREAK:** a corridor lights ahead of them. |
-
----
+| 1 | Mountain road — car | Rick, Beto | Establish friendship and Rick's need for control. Navigation redraws. |
+| 2 | Mountain road — deeper range | Rick, Beto | Public-road logic deteriorates while navigation insists they are correct. |
+| 3 | Unmarked fork | Rick, Beto | They choose the wrong branch rather than backtracking. |
+| 4 | Mountain bend / overlook | Rick, Beto | First fragmented view: glass, stone and water embedded into the mountain rather than a mansion sitting on it. Rick stops. |
+| 5 | Overlook | Rick, Beto | Debate: estate, resort, private development. Beto wants closer look. |
+| 6 | Approach through landscape | Rick, Beto | Reveal maintained nature, paths/roads and pieces of architecture without a conventional perimeter. |
+| 7 | Residential estate exterior | Rick, Beto | Scale expands: pools, tennis/basketball, gardens, waterfalls, guest structures, terraces, vehicles. They assume this enormous estate is the whole property. |
+| 8 | Exterior terrace / architecture | Rick, Beto | No obvious gate, guards, cameras, guardhouse or conventional front door. Beto notices an architectural seam. |
+| 9 | Prototype One residential domain | Adrian, Marcus; La Doña in continuity | Establish Adrian/Marcus privately; establish La Doña as part of the human environment without explaining her full role. Adrian's attention shifts to neural channel. |
+| 10 | Neural interface | Adrian, Ledger | `UNAUTHORIZED HUMAN PRESENCE DETECTED.` |
+| 11 | Residence | Adrian, Marcus | Marcus learns two civilians are outside. Adrian knows their location within the estate architecture. |
+| 12 | House systems / exterior intercut | Adrian, Marcus, Rick, Beto | House classifies the men as ordinary civilians and observes. |
+| 13 | Exterior seam | Rick, Beto | Beto tests a transition that quietly yields. |
+| 14 | Threshold | Rick, Beto | Rick follows. Interior is occupied, silent and impossibly refined. |
+| 15 | Residential circulation | Rick, Beto | They cannot identify the exact threshold behind them. **ACT I BREAK.** |
 
 ## ACT II-A — THE HOUSE RESPONDS
 
-| # | Location | Characters | Purpose / Conflict / Reveal / Exit Beat |
+| # | Location | Characters | Purpose / Exit Beat |
 |---|---|---|---|
-| 16 | Level 0 corridor | Rick, Beto | They follow the only obvious route while trying to remain near an exit. **Reveal:** their phones show contradictory states—power and hardware intact, useful connectivity absent. **Exit:** Beto receives a location result that makes no geographic sense. |
-| 17 | Gallery / interior court | Rick, Beto | Establish extreme luxury and absence of normal domestic clutter. **Conflict:** Beto wants evidence; Rick wants out before the owner appears. **Exit:** sound from behind makes them turn. Nothing is there. |
-| 18 | Level 0 branching hall | Rick, Beto | A directed voice-like acoustic cue seems to come from one side, then another. The House nudges their movement without openly speaking. **Reveal:** two corridors subtly close as options. **Exit:** Rick realizes they are being routed. |
-| 19 | Interior glass room | Rick, Beto | They stop moving and test the environment. Beto deliberately reverses direction; lighting and access respond. **Reveal:** the building is actively tracking intention. **Exit:** Rick says, “This place knows where we are.” |
-| 20 | Adrian’s private space | Adrian, Marcus | Marcus proposes the obvious solution: meet them, scare them, escort them out. Adrian prefers containment until he understands how the perimeter failed. **Exit:** he requests an exit route for the civilians. |
-| 21 | Neural interface | Adrian, Ledger | The Ledger declines immediate release under Protocol-preservation rules triggered by unexplained access. **Reveal:** Adrian cannot override the rule by ownership or rank alone. **Exit:** Marcus sees Adrian genuinely unsettled. |
-| 22 | Level 0 | Adrian, Marcus | Marcus challenges the contradiction: Adrian built the place, yet the place can refuse him. Adrian clarifies that it is doing what it was designed to do. **Exit:** Adrian decides to make direct contact. |
-| 23 | Controlled reception space | Rick, Beto, Adrian | Adrian appears without security personnel. Rick immediately apologizes and explains the wrong turn. Beto studies Adrian and the room. **Conflict:** Adrian knows more about them than they volunteered. **Exit:** Marcus enters. |
-| 24 | Reception space | All four | Marcus softens the encounter and confirms they are not under conventional arrest. Rick asks to leave. Adrian says he is trying to arrange exactly that. **Reveal:** even Adrian phrases departure as conditional. **Exit:** Beto asks what kind of house needs permission to let guests leave. |
-| 25 | Reception / adjoining hall | All four | Beto presses on the missing door, route changes, phones, and impossible acoustics. Adrian gives minimal explanations. **Conflict:** Rick wants Beto to stop antagonizing the owner. **Exit:** a system state tone interrupts them. |
-| 26 | Level 0 | All four + Ledger | The Ledger gives Adrian a private warning while visible architecture changes around everyone. **Reveal:** something beyond the civilian trespass is now changing facility state. **Exit:** Adrian orders everyone to stay together. |
-| 27 | Secured Level 0 chamber | All four | Adrian begins the smallest truthful explanation. Prototype One is not simply his residence. **Conflict:** Rick asks whether they have entered a government facility. Adrian says “No.” **Exit:** Beto asks, “Then whose?” |
-| 28 | Same | All four | Adrian names **The Directorate**. He describes it only as an institution older and more deeply embedded than the agencies Rick is imagining. **Reveal:** ordinary jurisdiction is not the correct frame. **Exit:** Rick asks whether anyone outside knows this place exists. |
-| 29 | Same | All four | Adrian refuses details and tries again to secure release. The Ledger blocks surface egress pending classification of the facility anomaly. **MIDPOINT:** their trespass is no longer the central emergency. **Exit:** lights shift from residential to operational. |
+| 16 | Residential corridor | Rick, Beto | Phones remain functional but useful connectivity becomes selectively meaningless. |
+| 17 | Gallery / interior court | Rick, Beto | Extreme luxury without ordinary domestic exposure; they remain convinced this is a billionaire estate. |
+| 18 | Branching hall | Rick, Beto | Directed acoustic cue and subtle access changes begin routing them. |
+| 19 | Glass/stone room | Rick, Beto | Beto tests the environment; Rick concludes the place knows where they are. |
+| 20 | Adrian's private space | Adrian, Marcus | Marcus proposes meeting and escorting them out; Adrian requests an exit route. |
+| 21 | Neural interface | Adrian, Ledger | Ledger refuses immediate release under Protocol-preservation rules. **Clarify:** it denies the requested action, not Adrian's physical access. |
+| 22 | Residence / concealed circulation | Adrian, Marcus | Adrian moves through a route invisible to ordinary circulation, establishing that he knows the building differently. Marcus challenges the fact that the Ledger can still refuse him. |
+| 23 | Controlled reception | Rick, Beto, Adrian | Adrian appears without security personnel. Rick explains the wrong turn. |
+| 24 | Reception | All four | Marcus softens encounter. Rick asks to leave. Beto notices Adrian phrases departure as conditional. |
+| 25 | Reception / hall | All four | Beto presses on missing entrance, route changes and acoustics. System-state tone interrupts. |
+| 26 | Residential domain | All four + Ledger | A facility event independent of trespass changes state. Adrian orders everyone together. |
+| 27 | Secured residential chamber | All four | Adrian admits Prototype One is not simply his residence. |
+| 28 | Same | All four | Adrian names **The Directorate**. |
+| 29 | Same | All four | Ledger blocks surface egress pending anomaly classification. **MIDPOINT:** trespass is no longer the central emergency. |
 
----
+## ACT II-B — THE HIDDEN EIGHTY PERCENT
 
-## ACT II-B — DESCENT
-
-| # | Location | Characters | Purpose / Conflict / Reveal / Exit Beat |
+| # | Location | Characters | Purpose / Exit Beat |
 |---|---|---|---|
-| 30 | Level 0 operations transition | All four | The House changes mode. Luxury surfaces conceal technical interfaces and hardened passages. **Reveal:** Prototype One has an institutional layer beneath the residence. **Exit:** a descent route opens. |
-| 31 | Descent access | All four | Rick refuses to go deeper and demands they remain near the surface. Adrian agrees in principle but the Ledger marks Level 0 as outside the current safe procedural zone. **Exit:** another route closes. |
-| 32 | Access vestibule | All four | Beto recognizes the key fact: the House is not trapping only them; Adrian and Marcus are being routed too. **Conflict:** Marcus asks Adrian what the system thinks is happening. **Exit:** Adrian cannot answer. |
-| 33 | Descent lift / shaft | All four | They commit to going down because every alternative is worse. **Reveal:** the depth indicator does not begin at a normal basement scale. **Exit:** Level -10. |
-| 34 | Level -10 | All four | First major aesthetic reframe: residential grandeur gives way to Brutalist containment architecture and research spaces. **Purpose:** destroy the “rich man’s smart house” explanation. **Exit:** Beto sees sealed modules extending beyond sight. |
-| 35 | Level -20 / transit spine | All four | Marcus realizes the underground footprint is far larger than he has ever seen. **Conflict:** he accuses Adrian of minimizing what Prototype One actually is. **Exit:** Adrian says Marcus was never cleared for the lower system. |
-| 36 | Level -30 | All four | Environmental and biological monitoring becomes explicit. Rick notices the House has been analyzing them from the beginning. **Reveal:** samples and biometrics can be inferred/collected through ordinary contact with the environment. **Exit:** Rick asks what it would do if they were a threat. |
-| 37 | Level -50 checkpoint | All four | Adrian answers indirectly: deterrence first, escalation if required. The facility’s defensive capability is implied without tactical exposition. **Exit:** the next barrier recognizes Adrian but still waits for Ledger authorization. |
-| 38 | Deep control module | Adrian, Ledger, others | Adrian attempts a high-level override to stop the descent and fails. **Reveal:** House loyalty is not personal loyalty; Protocol preservation outranks Adrian’s convenience. **Exit:** the Ledger references “Protocol integrity.” |
-| 39 | Deep control module | All four | Beto seizes on the term. Rick thinks “protocol” means policy or software. Marcus knows from Adrian’s reaction that it means something else. **Exit:** Beto asks Adrian directly: “What is the Protocol?” |
-| 40 | Pre-Vault transit | All four | Adrian decides partial disclosure is now safer than ignorance. **Reveal:** the House is not the core secret; it is an interface, containment system, and protective shell around something deeper. **Exit:** descent continues past the levels Marcus thought existed. |
-| 41 | Pre-Vault chamber | All four | Adrian explains what the Protocol is **not**: not God, not supernatural, not sentient in the human sense, not an AI with motives. **Conflict:** Rick hears this as semantic evasion. **Exit:** Adrian says, “It doesn’t want anything.” |
-| 42 | Pre-Vault chamber | All four | Adrian gives the Directorate’s working model: the Protocol is a captured copy / encoded architecture of reality—structure rather than personality. **Reveal:** anomalies in public reality are sometimes interpreted internally as interactions with that architecture. **Exit:** Beto asks how anyone could capture it. |
-| 43 | Final descent | All four | Adrian gives only fragmentary origin history: experimental lasers, altered-state research including DMT, mathematical patterns, and error-correcting-code analogies. Nobody claims full understanding. **Exit:** the lift passes the last conventional level marker and begins the run to -100. |
-
----
+| 30 | Concealed residential transition | All four | Adrian opens/uses architecture Rick and Beto could never have identified. The estate's hidden institutional layer appears. |
+| 31 | Estate support depths | All four | Rick refuses deeper movement. Ledger marks the surface outside the current safe procedural zone. Service infrastructure proves Level 0 is only the cap. |
+| 32 | Intermediate access | All four | Beto realizes the House is routing Adrian too. Adrian knows where routes go but not why the Ledger requires this one. |
+| 33 | Deep transit / shaft | All four | Depth display reveals many intermediate levels rather than a normal basement stack. |
+| 34 | Level -10 research sector | All four | First institutional reframe: laboratories and distributed modules embedded through rock. Luxury is gone. |
+| 35 | Intermediate sectors / -20 axis | All four | Directorate operations, computing and infrastructure extend laterally. Marcus realizes the true footprint is enormous. |
+| 36 | Level -30 staff arrival/operations hub | All four; minimal staff possible | Reveal the human workforce and the lateral ~30-mile transit connection. Staff circulation never passes through the residence. Personnel recognize only authorized routes/sections. |
+| 37 | Level -30 / restricted connection | All four | Adrian explains staff are compartmentalized and do not know what the deepest systems serve. Rick understands people can work here for years without knowing what is below. |
+| 38 | Levels -31 to -49 distributed infrastructure | All four | Power, thermal, computing, robotics, maintenance and isolated research appear as separated modules rather than continuous floors. |
+| 39 | Approaching -50 | All four | Beto seizes on `Protocol integrity` language. Marcus knows the term matters from Adrian's reaction. |
+| 40 | Level -50 deep operations | All four | Last major dense human facility. Adrian attempts to stop/reclassify the descent; Ledger refuses on preservation grounds. **Reframe:** access is not authority. |
+| 41 | Below -50 threshold | All four | Adrian explains what the Protocol is not: not God, supernatural, sentient AI, reactor, Vault or Quantum Module. |
+| 42 | Deep geological descent | All four | The occupied facility falls away. Mostly solid bedrock and sparse infrastructure. Adrian gives the captured-reality-architecture model. |
+| 43 | Deep descent | All four | Fragmentary origin: lasers, DMT/altered-state research, mathematical structures, error-correcting-code analogies. Distance itself becomes containment. |
 
 ## ACT III — THE VAULT
 
-| # | Location | Characters | Purpose / Conflict / Reveal / Exit Beat |
+| # | Location | Characters | Purpose / Exit Beat |
 |---|---|---|---|
-| 44 | Level -100 arrival | All four | Doors open onto architecture built for containment rather than human comfort. The cold, vacuum systems, and isolation engineering make the abstract explanation physically credible. **Exit:** Rick sees the Vault sphere. |
-| 45 | Vault approach | All four | Adrian explains that the stored interface/data can be destroyed even if the underlying architecture of reality cannot. **Purpose:** separate the Protocol itself from the human-built key/interface. **Exit:** Beto sees the Quantum Module. |
-| 46 | Vault observation zone | All four | Reveal the ultra-cold Quantum Module and the physical systems maintaining it. Marcus realizes this is the true center of Prototype One. **Exit:** a UV pulse / system event occurs outside expected cadence. |
-| 47 | Vault | All four + Ledger | The Ledger announces: `PROTOCOL ANOMALY DETECTED.` No one has an immediate interpretation. **Conflict:** Adrian demands scope and origin. **Exit:** the system does not provide a normal diagnostic answer. |
-| 48 | Vault | All four + Ledger | Measurements disagree with one another while remaining internally valid. Beto recognizes a pattern shift; Rick focuses on whether the event can affect the surface. **Reveal:** the anomaly may not fit ordinary categories of local malfunction. **Exit:** Adrian orders isolation. |
-| 49 | Vault | Adrian, Ledger, Rick, Beto, Marcus | The Ledger prioritizes Protocol-preservation rules over Adrian’s requested response. The system appears to be evaluating the anomaly against deeper criteria. **Exit:** all status displays go momentarily still. |
-| 50 | Vault | All four + Ledger | Silence. Then the facility resolves into a new state: `PROTOCOL ANOMALY ACCEPTED.` Nobody celebrates; the phrase is worse than failure because it implies incorporation rather than correction. **FINAL IMAGE:** the cold machine continues operating as if reality has simply changed its mind. **CUT TO BLACK.** |
-
----
+| 44 | Level -100 access complex | All four | After the enormous geological gap, doors open on a small isolated engineering installation approximately one mile below the residence. |
+| 45 | Vault approach | All four | Reveal vast vacuum-isolated spherical containment architecture surrounded by bedrock. Adrian separates the destructible human interface from the underlying Protocol architecture. |
+| 46 | Vault observation | All four | Engineering dwarfs the relatively small ultra-cold Quantum Module. A UV pulse/system event occurs outside expected cadence. |
+| 47 | Vault | All four + Ledger | `PROTOCOL ANOMALY DETECTED.` Adrian demands scope/origin. |
+| 48 | Vault | All four + Ledger | Measurements disagree while remaining internally valid. Beto recognizes structured pattern change without understanding it. |
+| 49 | Vault | All four + Ledger | Ledger prioritizes preservation rules over Adrian's requested response. Adrian knows every way out of the room but not what the anomaly means. |
+| 50 | Vault | All four + Ledger | `PROTOCOL ANOMALY ACCEPTED.` **CUT TO BLACK.** |
 
 ## Drafting Targets
-
-- **Act I:** Scenes 1–15, approximately 25–30 screenplay pages.
-- **Act II-A:** Scenes 16–29, approximately 25–30 pages.
-- **Act II-B:** Scenes 30–43, approximately 30–35 pages.
-- **Act III:** Scenes 44–50, approximately 15–20 pages.
-- **Draft target:** approximately 100–115 pages before compression.
+- Act I: ~25–30 pages.
+- Act II-A: ~25–30 pages.
+- Act II-B: ~30–35 pages.
+- Act III: ~15–20 pages.
+- Draft target: ~100–115 pages before compression.
 
 ## Ledger Rule
-
-A scene may change in execution, location, or dialogue as long as its required structural function survives. Any change that contradicts `01_Hard_Canon.md` or removes a Structural Canon beat requires an explicit canon revision rather than a silent rewrite.
+A scene may change in execution, location or dialogue if its structural function survives. `01_Hard_Canon.md` controls all conflicts. No screenplay scene may revert Prototype One to a five-level basement, expose the Protocol to ordinary staff, route normal staff through the residence, deny Adrian complete physical access, collapse the -50-to--100 geological separation, or omit La Doña from project continuity.
