@@ -94,7 +94,7 @@ A wall that appears solid to a scientist may be a doorway to Adrian.
 
 An elevator that appears to terminate may have destinations only Adrian knows exist.
 
-Physical access, however, does not equal absolute authority: Protocol-preservation rules can still supersede Adrian's commands.
+Physical access, however, does not equal absolute authority: Protocol-preservation rules can still supersede Adrian's commands — meaning the House can refuse, warn, withhold cooperation, or go silent, not physically or systemically compel him. See `The_Architects_Ledger.md`.
 
 ---
 
