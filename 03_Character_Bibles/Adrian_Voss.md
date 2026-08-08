@@ -10,7 +10,7 @@ Adrian represents the burden of access. He has extraordinary knowledge and resou
 He appears to own everything around him while the most important thing in his life cannot truly be owned.
 
 ## Relationship to the House
-The House protects Adrian, protects the Protocol from Adrian, and protects Adrian from the Protocol. He can issue instructions, but Protocol-bound rules can supersede him.
+The House protects Adrian, protects the Protocol from Adrian, and protects Adrian from the Protocol. He can issue instructions, but Protocol-bound rules can supersede him — the House can refuse, warn, or withhold cooperation, but cannot physically or systemically compel him.
 
 ## Complete Physical Access — Hard Rule
 Adrian has access to **every part of Prototype One**.
@@ -27,7 +27,7 @@ Among humans, **only Adrian knows the facility as one complete physical architec
 
 Employees and section managers know only permitted fragments. A corridor, wall, lift, or room that appears terminal to them may conceal another route that Adrian knows.
 
-His complete physical access does not mean the Architect's Ledger must obey every command. **Access and authority are separate concepts.** Protocol-preservation rules can still override Adrian operationally.
+His complete physical access does not mean the Architect's Ledger must obey every command. **Access and authority are separate concepts.** Protocol-preservation rules can still supersede Adrian operationally — through refusal, warning, or withheld cooperation, never through physical or systemic compulsion. See `The_Architects_Ledger.md` for the full boundary.
 
 ## Relationship to Staff
 Adrian can move between the residential estate and the classified Directorate complex without using normal staff circulation. The workforce arrives separately through the 30-mile transit system at Level -30 and does not normally see the residence.
