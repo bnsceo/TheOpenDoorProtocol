@@ -103,8 +103,8 @@ This file records the current locked canon for **The Open Door Protocol**. Draft
 - Level -100 / the Vault is roughly **one mile below the residence** and is profoundly isolated.
 - The Vault contains a vacuum-isolated spherical containment structure associated with Protocol storage/access infrastructure.
 - A relatively small Quantum Module operates at conditions approaching absolute zero and uses a controlled ultraviolet pulse as part of its operation.
-- **The descent to Level -100 is not a voluntary investigation.** The Vault/deep route is effectively designed as a one-way tomb or terminal containment destination.
-- Characters descend only because the systemic containment catastrophe makes remaining above equivalent to annihilation. Going deeper is an act of desperate survival, not curiosity.
+- **Adrian's descent to Level -100 is a chosen act, made under severe circumstantial pressure and explicitly against the House's warning — not a literal "remain above and die" mechanic.** The Vault/deep route remains terminal in design (effectively a one-way containment destination), but Adrian's decision to enter it is his own.
+- Only Adrian reaches Level -100. Marcus guides him partway down before being cut off by the lockdown; Rick and Beto never reach this level.
 
 ## House Intelligence
 - The House AI is called **The Architect's Ledger**.
@@ -137,13 +137,12 @@ This file records the current locked canon for **The Open Door Protocol**. Draft
 - The discovery history involves experiments with lasers and altered states involving DMT.
 - The conceptual research lineage may draw inspiration from information-theoretic physics, error-correcting-code analogies in theoretical physics, and consciousness/reality models, but the story must remain its own fiction.
 
-## Film One Anomaly Trigger
-- Rick and Beto are **not chosen**, secretly special, or knowingly carrying a key.
-- Something mundane associated with their arrival/origin inadvertently introduces a physical variable that Prototype One's controlled environment did not anticipate.
-- Candidate mechanisms include a particular radio-frequency interaction, lithium-battery behavior, radiation/emissions associated with their vehicle/transit, physical mass, temporal displacement, or another ordinary technological/environmental signature.
-- **The exact mundane trigger is intentionally not yet locked.** Do not silently select one candidate as canon until the creator approves it.
-- Whatever trigger is ultimately chosen must produce a coherent causal relationship between the intrusion, passive scanning/motion-detection or related systems, the Protocol anomaly, Adrian's neural-interface destabilization, and the scientific containment catastrophe.
-- The trigger must remain mundane enough that Rick and Beto have no reasonable way to know they caused anything.
+## Film One Anomaly Trigger — LOCKED
+- Rick and Beto are **not chosen**, secretly special, and are **not the physical cause of the anomaly**. Their arrival is causally unrelated to the trigger; the two are simultaneous, not connected.
+- The trigger originates entirely within Prototype One, through Adrian. A routine neural-link maintenance sync — something he has performed many times before — is degraded by his cumulative fatigue, producing a timing/latency drift he would not produce rested.
+- That drift interacts with an uncorrected, decades-old calibration gap: the link system's auto-compensation logic was built to handle abrupt Director-side failure, never slow drift, and has never been re-baselined against this condition.
+- Auto-compensation reaches into live superconducting field regulation, introducing oscillation against a baseline that has likewise never been revisited. The field then chases its own correction, becoming self-reinforcing — this is the origin of the cascading containment failure.
+- Rick and Beto's function in the story is proximity and witness, not causation. They never learn, and have no reasonable way to know, that anything they did contributed to the catastrophe — because nothing they did did.
 
 ## Anomaly Consequences
 - The anomaly is systemic rather than merely a warning message.
@@ -151,7 +150,8 @@ This file records the current locked canon for **The Open Door Protocol**. Draft
 - It directly destabilizes Adrian through his neural connection, attacking the continuity by which he knows who he is and what he is doing.
 - Marcus becomes Adrian's external human reference/checksum through shared concrete history.
 - La Doña notices physical changes in Prototype One that characters focused on screens, politics, or theory may miss.
-- The crisis escalates until remaining in the normal facility is unsurvivable and the descent toward Level -100 becomes the only available survival path.
+- The crisis escalates to the point that continuing operations above is no longer safe or sustainable. Adrian chooses to continue down toward Level -100 despite the House's explicit warning against it; the descent is circumstantially necessary, not literally forced.
+- Marcus guides Adrian partway down before the lockdown cuts him off; Adrian completes the final descent alone.
 - Exact anomaly physics must be developed consistently before final screenplay lock.
 
 ## Anomalies
@@ -189,10 +189,11 @@ The following are not active canon unless explicitly restored:
 - Depicting the Vault/Protocol interface immediately beneath the ordinary facility.
 - Giving ordinary Prototype One scientists knowledge of the Protocol.
 - Treating the Level -100 descent as a voluntary investigation or tour.
-- Locking a specific mundane anomaly trigger before creator approval.
+- Treating Rick and Beto's arrival, vehicle, or belongings as the physical cause of the anomaly (superseded — see locked Film One Anomaly Trigger above).
+- Treating the descent to Level -100 as literally forced by a "remain above and die" mechanic (superseded — see Deep Facility / Vault above).
 
 ## Franchise Direction
-- Film 1 centers on discovery, voluntary escalation inside the residential estate, the House's observation of ordinary behavior, the simultaneous containment catastrophe, Adrian's identity destabilization, Marcus's effort to preserve Adrian, and the forced descent toward the buried system.
+- Film 1 centers on discovery, voluntary escalation inside the residential estate, the House's observation of ordinary behavior, the simultaneous containment catastrophe, Adrian's identity destabilization, Marcus's effort to preserve Adrian, and Adrian's chosen descent toward the buried system.
 - Film 1 ends at or near a major Vault revelation with the phrase **“Protocol anomaly accepted.”** functioning as a cliffhanger or final destabilizing beat.
 - Film 2 explores aftermath, learning, consequences, and the possibility of a hard reset.
 - Film 3 expands toward global integration and the full Directorate/Protocol relationship.
