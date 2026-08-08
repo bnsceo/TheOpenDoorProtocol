@@ -27,18 +27,24 @@ This file records the current locked canon for **The Open Door Protocol**. Draft
 - **Adrian has access to every part of Prototype One.**
 - **Among humans, Adrian alone knows the complete physical architecture: every passage, hidden doorway, concealed lift, crossover, service route, emergency route, and connection between domains.**
 - Complete physical access does not make Adrian operationally sovereign over Protocol-preservation rules.
+- When Adrian discovers the unsolicited visitors, **he does not panic**. He trusts the House's power and security, watches events unfold, and initially finds the unprecedented situation amusing.
+- The Protocol anomaly later affects Adrian directly through his connection/interface, scrambling memory, identity, sanity, and/or continuity of self. The exact manifestation can be refined in screenplay mechanics, but Adrian's cognitive destabilization is canon.
 
 ## Marcus
 - Marcus is Adrian Voss's lifelong friend dating back to middle school.
 - Marcus is not the intruder and not the thief.
 - Adrian and Marcus experimented with DMT in college; this is part of their shared history.
 - Marcus is already inside Prototype One with Adrian when the two outsiders arrive.
+- **Marcus is the human archive of who Adrian actually is.** When the anomaly disrupts Adrian's memory and identity, Marcus uses concrete shared history to reconstruct/re-anchor Adrian's human continuity.
+- Marcus is therefore operationally essential to Adrian's survival of the anomaly, not merely emotional support.
 
 ## La Doña
 - **La Doña is an established character and must remain in project continuity.**
 - She is an older Latina woman associated with Prototype One.
-- She is highly intuitive and perceptive, but this is human intuition rather than supernatural ability.
-- Her exact biography, job title, clearance, and relationship history remain open until explicitly locked.
+- She is highly intuitive and perceptive, but this is human perception rather than supernatural ability.
+- **She is funny without trying to be.** Her humor must arise naturally from character, timing, blunt observation, and circumstance rather than deliberate comic-relief writing.
+- While others focus on conversations, screens, politics, procedures, or theories, La Doña is unusually tuned to the physical reality and sensory baseline of the building and can notice changes others overlook.
+- Do not inflate or reinvent her role merely to give her more plot importance.
 - La Doña does not automatically know about the Protocol and does not supersede Adrian's unique complete knowledge of Prototype One.
 
 ## The Two Discoverers
@@ -48,9 +54,17 @@ This file records the current locked canon for **The Open Door Protocol**. Draft
 - They are not professional criminals and do not arrive intending to rob anyone.
 - Rick is a 51-year-old white male, financially stable, cautious, and in a midlife crisis.
 - Beto is his 45-year-old visiting Hispanic friend, smarter, more pattern-oriented, and less cautious.
-- The apparent isolation and absence of visible security cause them to briefly think like trespassers/criminals.
-- They believe they have stumbled onto an unguarded ultra-luxury mansion.
+- They initially believe the ultra-luxury estate is abandoned or otherwise inexplicably unattended.
+- **They do not immediately leave because they begin enjoying the estate.** They swim in the pools, use amenities, relax, and progressively explore more of the property.
+- Their trespass escalates voluntarily and incrementally. The apparent absence of consequences continually shifts what they are willing to justify doing next.
 - Their discovery, not a planned burglary, initiates the external plot.
+
+## The House's Sociological Question
+- The House focuses heavily on Rick and Beto because their behavior provides an accidental live answer to a vital sociological question: **What drives a normal person?**
+- The House observes how ordinary people can change under opportunity, social conditioning, group pressure, mutual reinforcement, rationalization, perceived anonymity, absence of visible authority, and escalating commitment.
+- The haunting implication is not that Rick and Beto are secretly exceptional or inherently criminal. It is that under the right structural and political pressures, **almost anyone may be capable of behavior they previously believed was outside their identity**.
+- This strips away the comforting distance of history: ordinary people cannot safely assume that atrocities, complicity, or radical behavioral transformation belong only to uniquely evil people in another time.
+- The House's observation of Rick and Beto is therefore thematically important, but the House must not become a sadistic experimenter manufacturing suffering merely to test them.
 
 ## Prototype One / The House
 - Prototype One is an ultra-luxury residence and classified Directorate megastructure hidden in remote mountains/hills.
@@ -71,6 +85,9 @@ This file records the current locked canon for **The Open Door Protocol**. Draft
 - **The scientists and ordinary facility staff do not know about the Protocol.**
 - Personnel know only the rooms, systems, data, and circulation required for their assigned work.
 - Section managers can know more of their own operational area without possessing the complete picture.
+- During the Film One crisis, the scientific levels experience a **catastrophic failure of physical containment** simultaneous with the residential intrusion/anomaly chain.
+- The scientists cease being passive background observers and become active participants fighting to survive and understand a facility whose controlled machinery is becoming dangerous.
+- Heavy equipment and containment infrastructure can become environmental hazards during the failure; the crisis must remain grounded in the fictional anomaly mechanics rather than generic monster/horror behavior.
 
 ## Staff Transit / Level -30
 - Staff do not normally enter through or see Adrian's residential domain.
@@ -86,6 +103,8 @@ This file records the current locked canon for **The Open Door Protocol**. Draft
 - Level -100 / the Vault is roughly **one mile below the residence** and is profoundly isolated.
 - The Vault contains a vacuum-isolated spherical containment structure associated with Protocol storage/access infrastructure.
 - A relatively small Quantum Module operates at conditions approaching absolute zero and uses a controlled ultraviolet pulse as part of its operation.
+- **The descent to Level -100 is not a voluntary investigation.** The Vault/deep route is effectively designed as a one-way tomb or terminal containment destination.
+- Characters descend only because the systemic containment catastrophe makes remaining above equivalent to annihilation. Going deeper is an act of desperate survival, not curiosity.
 
 ## House Intelligence
 - The House AI is called **The Architect's Ledger**.
@@ -118,6 +137,23 @@ This file records the current locked canon for **The Open Door Protocol**. Draft
 - The discovery history involves experiments with lasers and altered states involving DMT.
 - The conceptual research lineage may draw inspiration from information-theoretic physics, error-correcting-code analogies in theoretical physics, and consciousness/reality models, but the story must remain its own fiction.
 
+## Film One Anomaly Trigger
+- Rick and Beto are **not chosen**, secretly special, or knowingly carrying a key.
+- Something mundane associated with their arrival/origin inadvertently introduces a physical variable that Prototype One's controlled environment did not anticipate.
+- Candidate mechanisms include a particular radio-frequency interaction, lithium-battery behavior, radiation/emissions associated with their vehicle/transit, physical mass, temporal displacement, or another ordinary technological/environmental signature.
+- **The exact mundane trigger is intentionally not yet locked.** Do not silently select one candidate as canon until the creator approves it.
+- Whatever trigger is ultimately chosen must produce a coherent causal relationship between the intrusion, passive scanning/motion-detection or related systems, the Protocol anomaly, Adrian's neural-interface destabilization, and the scientific containment catastrophe.
+- The trigger must remain mundane enough that Rick and Beto have no reasonable way to know they caused anything.
+
+## Anomaly Consequences
+- The anomaly is systemic rather than merely a warning message.
+- It destabilizes physical containment and causes controlled scientific/engineering environments to become dangerous.
+- It directly destabilizes Adrian through his neural connection, attacking the continuity by which he knows who he is and what he is doing.
+- Marcus becomes Adrian's external human reference/checksum through shared concrete history.
+- La Doña notices physical changes in Prototype One that characters focused on screens, politics, or theory may miss.
+- The crisis escalates until remaining in the normal facility is unsurvivable and the descent toward Level -100 becomes the only available survival path.
+- Exact anomaly physics must be developed consistently before final screenplay lock.
+
 ## Anomalies
 - What the public might interpret as a Mandela Effect can, within Directorate language, correspond to a Protocol anomaly.
 - Approved internal phrases include:
@@ -139,6 +175,11 @@ This file records the current locked canon for **The Open Door Protocol**. Draft
 The following are not active canon unless explicitly restored:
 - Marcus as the intruder.
 - A professional thief as the primary discoverer.
+- Rick or Beto being secretly chosen/special agents of the anomaly.
+- Rick and Beto immediately trying to leave upon discovering the estate.
+- Adrian panicking when the visitors are detected.
+- Marcus functioning merely as generic moral support during Adrian's anomaly.
+- Turning La Doña into a mystical oracle, deliberate comic-relief character, or newly invented institutional executive.
 - The House deliberately calling or luring random people to itself.
 - Sentinel/Warden as replacement names for the established House intelligence.
 - A PG-13 target.
@@ -147,9 +188,11 @@ The following are not active canon unless explicitly restored:
 - Depicting Prototype One as only five underground floors.
 - Depicting the Vault/Protocol interface immediately beneath the ordinary facility.
 - Giving ordinary Prototype One scientists knowledge of the Protocol.
+- Treating the Level -100 descent as a voluntary investigation or tour.
+- Locking a specific mundane anomaly trigger before creator approval.
 
 ## Franchise Direction
-- Film 1 centers on discovery, entry, escalating comprehension of Prototype One, Adrian/Marcus, and the buried system.
+- Film 1 centers on discovery, voluntary escalation inside the residential estate, the House's observation of ordinary behavior, the simultaneous containment catastrophe, Adrian's identity destabilization, Marcus's effort to preserve Adrian, and the forced descent toward the buried system.
 - Film 1 ends at or near a major Vault revelation with the phrase **“Protocol anomaly accepted.”** functioning as a cliffhanger or final destabilizing beat.
 - Film 2 explores aftermath, learning, consequences, and the possibility of a hard reset.
 - Film 3 expands toward global integration and the full Directorate/Protocol relationship.
