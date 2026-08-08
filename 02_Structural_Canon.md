@@ -16,12 +16,12 @@ Adrian must decide how much to reveal and how much to contain. Marcus becomes th
 The story reframes. The central mystery is no longer how advanced the mansion is. Prototype One is only an interface around something much deeper. The Directorate and the buried levels come into view.
 
 ### Act II-B — Descent / Competing Interpretations
-The discoverers, Adrian, and Marcus become entangled in a controlled descent through deeper layers of the facility. Each layer changes the apparent genre of the situation: luxury residence, intelligence site, research complex, containment architecture, then reality-interface infrastructure.
+Rick, Beto, and Marcus become entangled in the upper and mid layers of the facility as the failure escalates. Marcus guides Adrian partway down before being cut off by the lockdown; only Adrian continues to the final descent, alone. Each layer changes the apparent genre of the situation: luxury residence, intelligence site, research complex, containment architecture, then reality-interface infrastructure.
 
 The House increasingly acts according to Protocol rules rather than Adrian's immediate wishes. This establishes that Adrian owns neither the House nor the truth in any simple sense.
 
 ### Act III — The Vault
-The characters reach the deepest meaningful threshold. The Protocol is revealed not as an AI or entity but as encoded architecture underlying reality. The danger comes from human interpretation, access, error, and the consequences of anomalies—not from an evil consciousness.
+Adrian reaches the deepest meaningful threshold alone. The Protocol is revealed not as an AI or entity but as encoded architecture underlying reality. The danger comes from human interpretation, access, error, and the consequences of anomalies—not from an evil consciousness.
 
 The ending destabilizes the apparent resolution with a detected anomaly and the acceptance state:
 
