@@ -2,7 +2,7 @@
 
 **Working title:** *The Open Door Protocol*
 
-**Primary civilian discoverers:** Richard “Rick” Hale, 51, and Gabriel “Gabe” Morales, 45.
+**Primary civilian discoverers:** Richard “Rick” Hale, 51, and Sebastián “Sebas” Morales, 45.
 
 **Blueprint:** 50 scenes. The sequence structure below controls pacing and revelation order; the detailed scene authority is `Scene_Ledger.md`.
 
@@ -11,22 +11,22 @@
 ## ACT I — DISCOVERY AND THRESHOLD
 
 ### Sequence 1 — Wrong Turn — Scenes 1–4
-Rick and Gabe are introduced through ordinary friendship, irritation, and midlife tension. Navigation becomes unreliable on an increasingly remote mountain road. A wrong turn produces the impossible first view of Prototype One.
+Rick and Sebas are introduced through ordinary friendship, irritation, and midlife tension. Navigation becomes unreliable on an increasingly remote mountain road. A wrong turn produces the impossible first view of Prototype One.
 
 **Sequence turn:** They should leave. Instead, they stop.
 
 ### Sequence 2 — The House With No Door — Scenes 5–8
-They approach on foot and inspect the property. The residence appears absurdly exposed for something so valuable: no conventional gate, visible cameras, guards, staff, or obvious entrance. Gabe treats the contradictions as a puzzle; Rick sees legal and practical danger.
+They approach on foot and inspect the property. The residence appears absurdly exposed for something so valuable: no conventional gate, visible cameras, guards, staff, or obvious entrance. Sebas treats the contradictions as a puzzle; Rick sees legal and practical danger.
 
 **Sequence turn:** They cross the first boundary they cannot clearly identify as a boundary.
 
 ### Sequence 3 — Unauthorized Presence — Scenes 9–12
-Inside, Adrian Voss and Marcus are established before the intrusion dominates the room. The Architect’s Ledger informs Adrian through his neural link that two unauthorized humans are present. The House already knows more about Rick and Gabe than the men know about the House.
+Inside, Adrian Voss and Marcus are established before the intrusion dominates the room. The Architect’s Ledger informs Adrian through his neural link that two unauthorized humans are present. The House already knows more about Rick and Sebas than the men know about the House.
 
 **Sequence turn:** Adrian decides to observe before confronting them.
 
 ### Sequence 4 — Threshold — Scenes 13–15
-Rick and Gabe discover what appears to be a route inside. The transition is too easy. Only after they cross does the architecture quietly remove the assumptions that would let them retrace their steps.
+Rick and Sebas discover what appears to be a route inside. The transition is too easy. Only after they cross does the architecture quietly remove the assumptions that would let them retrace their steps.
 
 **ACT I BREAK:** They are inside Prototype One, and the House has begun managing the encounter.
 
@@ -45,7 +45,7 @@ Adrian and Marcus debate what to do. Marcus argues that two lost civilians can b
 **Sequence turn:** Adrian is forced to meet the problem rather than simply command it away.
 
 ### Sequence 7 — Contact — Scenes 23–26
-The four men finally meet. Rick wants a clean exit. Gabe wants an explanation. Marcus tries to normalize the situation. Adrian’s controlled authority only makes the contradictions more obvious.
+The four men finally meet. Rick wants a clean exit. Sebas wants an explanation. Marcus tries to normalize the situation. Adrian’s controlled authority only makes the contradictions more obvious.
 
 **Sequence turn:** The House prevents the simple civilian resolution Adrian proposes.
 
@@ -59,7 +59,7 @@ Adrian gives the smallest explanation possible: Prototype One is not merely his 
 ## ACT II-B — DESCENT
 
 ### Sequence 9 — Deeper Event — Scenes 30–33
-A facility state change occurs independently of the trespass. Systems that had been treating Rick and Gabe as a security problem begin treating all four men as variables inside a larger event. Surface-level containment is no longer sufficient.
+A facility state change occurs independently of the trespass. Systems that had been treating Rick and Sebas as a security problem begin treating all four men as variables inside a larger event. Surface-level containment is no longer sufficient.
 
 **Sequence turn:** The House directs them downward.
 
@@ -76,7 +76,7 @@ Adrian attempts to override the Ledger and fails. The Protocol is named. The civ
 ### Sequence 12 — Reality Architecture — Scenes 41–43
 Adrian explains what the Protocol is not: not God, not a spirit, not a conventional AI, not something with wants. He then states the Directorate’s working interpretation: a captured copy or encoded architecture of reality itself. Fragmentary origin references include experimental lasers, altered-state research, mathematical structures, and error-correcting-code analogies.
 
-**Sequence turn:** Gabe recognizes that Adrian believes the explanation literally.
+**Sequence turn:** Sebas recognizes that Adrian believes the explanation literally.
 
 ---
 
