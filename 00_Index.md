@@ -25,7 +25,8 @@
 - [The Directorate](04_World/The_Directorate.md)
 - [Prototype One](04_World/Prototype_One.md)
 - [Prototype One Visual Architecture Bible](04_World/Prototype_One_Visual_Bible.md)
-- [Facility Levels](04_World/Facility_Levels.md)
+- [Facility Geography](04_World/Facility_Levels.md)
+- [Anomaly Physics](04_World/Anomaly_Physics.md)
 - [Personnel and Compartmentalization](04_World/Personnel_and_Compartmentalization.md)
 - [The Protocol](04_World/The_Protocol.md)
 - [The Architect's Ledger](04_World/The_Architects_Ledger.md)
@@ -57,11 +58,15 @@
 ## Current Prototype One Locks
 - Residential estate is roughly 20% of the complete functional complex.
 - Residence is carved/integrated into the mountain and includes extensive outdoor nature and resort amenities.
-- Major negative level numbers are sector/depth markers, not the total number of floors.
+- Prototype One is **not a hundred-floor underground tower**; old negative-number level labels are retired from active story geography.
+- Major geography: Residential Domain → Estate Support → Research & Operations → Directorate Infrastructure / Staff Arrival → Deep Containment → Director-only Deep Access → Bedrock Descent → Final Isolation Station → Vault.
 - Minimal compartmentalized scientific/engineering staff do not know about the Protocol.
-- Staff commute through a roughly 30-mile tunnel terminating at Level -30 and do not normally see the residence.
+- Staff commute through a roughly 30-mile horizontal tunnel into a separate operations zone and do not normally see the residence.
 - Adrian alone knows every passage, hidden doorway, and physical route through Prototype One.
-- Level -100 / Vault is approximately one mile below the residence and separated from the normal facility by a huge bedrock gap.
+- The Vault is approximately **one mile beneath the residence, embedded in bedrock**, with most of that vertical distance consisting of solid mountain rather than occupied floors.
+- Film One anomaly physics and the neural-disconnect climax are locked in `04_World/Anomaly_Physics.md`.
 
 ## Working Rule
 Any new idea that contradicts Hard Canon should be recorded as a proposed revision rather than silently inserted into downstream files.
+
+The novel and screenplay remain downstream of canon. A draft can discover a better idea, but it cannot silently create or override canon.
