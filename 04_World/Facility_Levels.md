@@ -1,78 +1,102 @@
-# Facility Levels
+# Facility Geography
 
 ## Governing Scale Rule
-Prototype One is a mountain megastructure approximately one mile deep. The labels **-10, -20, -30, -50, and -100 are major sector/depth markers, not five individual floors**.
+Prototype One is **not** a hundred-floor underground tower.
 
-There are many intermediate floors, modules, shafts, service volumes, laboratories, mechanical spaces, storage areas, cavities, and regions of solid rock. The facility spreads horizontally through the mountain as well as vertically.
+The Vault sits approximately **one mile vertically beneath the residence, embedded in bedrock**. Most of that vertical distance is solid mountain, not occupied architecture.
 
-## Level 0 / Residential Domain
-The upper residential environment is itself extensive and can occupy multiple interconnected elevations and wings. It combines earth-sheltered contemporary luxury, carved natural stone, monumental glass, restrained Baroque/Beaux-Arts influence, and selective Brutalist geometry.
+Prototype One is large primarily because it spreads laterally through the mountain, combines several substantial functional zones, and includes a deep restricted access path through otherwise continuous rock.
 
-The residential estate includes the house and resort-scale outdoor amenities: pools, tennis, basketball, gardens, water features, guest pavilions, garages/car collection, trails, terraces, and preserved nature.
+Old negative-number labels such as `-10`, `-20`, `-30`, `-50`, and `-100` are retired from active story geography because they falsely imply a conventional one-hundred-floor stack.
 
-Rick and Beto encounter this residential world and believe it is the whole property. In reality it represents only roughly 20% of Prototype One's complete functional scale.
+## Residential Domain
+The upper estate is extensive, fragmented, and terrain-integrated rather than presented as one giant visible mansion.
 
-## Levels -1 to -9 — Estate Support
-Residential and estate support systems can include service circulation, storage, kitchens/logistics, water, waste, environmental systems, workshops, medical support, garages, supplies, and other infrastructure needed to sustain the upper estate.
+It can occupy multiple interconnected elevations and wings carved into the slope and hidden by natural stone, vegetation, water, green roofs, and recessed monumental glass.
 
-## Level -10 Sector — Research / Operations
-A multi-level research zone rather than a single floor. Laboratories, analysis spaces, clean rooms, controlled testing, specialized instrumentation, and supporting technical spaces.
+The residential estate includes pools, tennis, basketball, gardens, water features, guest pavilions, garages/car collection, trails, terraces, spa/wellness areas, and preserved nature.
 
-## Levels -11 to -19
-Additional research, fabrication, testing, maintenance, and compartmentalized technical modules.
+Rick and Beto encounter this world first and reasonably believe it is the whole property. In reality it represents only roughly 20% of Prototype One's complete functional scale.
 
-## Level -20 Sector — Directorate Infrastructure
-Classified institutional functions including command, secure communications, archives, analysis, data infrastructure, briefing/meeting spaces, and restricted research.
+## Estate Support
+A limited collection of support levels and modules sits behind and below the residential domain: service circulation, storage, kitchens/logistics, water, waste, environmental systems, workshops, medical support, garages, supplies, and other infrastructure required to sustain the estate.
 
-## Levels -21 to -29
-Compartmentalized Directorate systems, computing, communications, archives, simulation, technical support, and isolated modules. Not every physical floor needs a unique narrative function.
+These are real floors/modules, but the story does not need dozens of numbered basement levels.
 
-## Level -30 — Staff Arrival / Operations Hub
-**The 30-mile Directorate staff transit tunnel terminates here.**
+## Research & Operations
+A substantial multi-level research zone occupies part of the mountain behind and below the estate.
 
-This is the normal arrival point for Prototype One's minimal scientific, engineering, and operations workforce. Staff can enter, work, and depart without passing through or seeing the residential estate.
+It includes laboratories, controlled testing spaces, clean rooms, analysis areas, specialized instrumentation, fabrication, maintenance, and compartmentalized technical modules.
 
-Level -30 also connects personnel only to the sectors authorized for their work. Staff circulation does not reveal the complete architecture.
+Ordinary scientific staff do not know about the Protocol.
 
-The horizontal staff tunnel is completely separate from the deep Level -100 descent.
+## Directorate Infrastructure / Staff Arrival
+A separate institutional zone contains secure communications, archives, analysis, computing, engineering support, briefing/meeting spaces, and restricted operations.
 
-## Levels -31 to -49 — Systems and Infrastructure
-Increasingly severe and fragmented infrastructure: distributed Architect's Ledger computing, sensors, environmental control, power and thermal systems, robotics, maintenance, secure storage, isolated research, data infrastructure, mechanical halls, reservoirs, and areas separated by substantial masses of rock.
+A dedicated Directorate staff-transit tunnel runs approximately **30 miles horizontally** from a remote terminal into this zone. Staff can arrive, work, and depart without passing through or seeing Adrian's residential estate.
 
-The complex should not read as a continuous underground office tower. Some regions are multi-story machinery volumes; some are small isolated modules; some are simply solid mountain crossed only by protected shafts.
+The staff tunnel is geographically and operationally separate from the deep Vault-access route.
 
-## Level -50 Sector — Deep Containment / Last Major Human Facility
-Highly restricted engineering, containment, redundant power/thermal systems, hardened archives, emergency capability, and other deep operations.
+## Deep Containment
+Below and farther inside the mountain is the final substantial human-occupied containment/engineering zone.
 
-This is approximately the end of the normal dense human facility.
+It contains highly restricted engineering, redundant power and thermal systems, containment support, hardened archives, emergency infrastructure, and the last dense concentration of normal human workspaces.
 
-## Below -50 — The Deep Gap
-The Protocol is **not directly underneath Level -50**.
+This is where familiar facility architecture begins to end.
 
-A huge vertical region of mostly solid bedrock separates the occupied complex from Level -100. Only highly restricted transit, maintenance/interlock stations, structural isolation systems, and essential infrastructure interrupt the geological mass.
+## Deep Access Boundary
+Beyond Deep Containment begins the Director-only deep-access system.
 
-The distance must feel enormous.
+Marcus can accompany Adrian through the ordinary and restricted facility only as far as the containment architecture physically permits. The final boundary is mechanically and operationally inaccessible to him. Adrian chooses to continue alone.
 
-## Level -100 — Vault Access
-Approximately one mile beneath the residence. This is not a normal basement floor. It is a small, isolated terminal installation dedicated to access, monitoring, cryogenic/vacuum systems, and containment support for the Vault.
+This is not an arbitrary plot separation and not the House physically forcing Marcus away.
+
+## The Bedrock Descent
+The deep-access route penetrates **thousands of feet of mostly solid bedrock**.
+
+A high-speed restricted lift/shaft carries Adrian through most of the vertical distance. Alongside it are only essential power, communications, maintenance/interlock infrastructure, structural isolation systems, and sparse engineering/service points.
+
+There are **no inhabited floors stacked alongside the shaft** for most of the descent.
+
+The geological distance itself is the point: the facility gives way to mountain.
+
+The lift does not terminate directly inside the Vault.
+
+## Final Isolation Station
+Several hundred feet above and/or laterally displaced from the Vault is a small final isolation station embedded in the bedrock.
+
+From there Adrian must proceed through the final restricted route on foot: authentication, containment/pressure transitions, service passage, and Vault perimeter access.
+
+This creates a physical separation between the deep-access transport system and the most isolated installation in Prototype One.
 
 ## The Vault
-A gigantic vacuum-isolated spherical containment environment embedded in ancient bedrock and separated from the upper facility by extreme geological distance.
+Approximately **one mile beneath the residence**, the Vault is an isolated scientific containment installation embedded in ancient bedrock.
 
-The engineering architecture is much larger than the relatively small Quantum Module/interface at its center.
+The Vault includes a gigantic vacuum-isolated spherical containment environment and supporting cryogenic, field-control, monitoring, and access infrastructure.
+
+The engineering surrounding the core interface is enormous.
 
 ## Quantum Module
-A classified human-built module operating at conditions approaching absolute zero and incorporating a controlled ultraviolet pulse. It is an interface/key associated with access to the Protocol; it is **not the Protocol itself**.
+At the center of that infrastructure is a comparatively small classified human-built Quantum Module operating at conditions approaching absolute zero and incorporating a controlled ultraviolet pulse.
+
+The Quantum Module is an interface/key associated with stored/accessed Protocol architecture. It is **not the Protocol itself**.
+
+## Manual Neural Isolation Point
+The deepest Director-access infrastructure includes a protected facility-side manual isolation point for Adrian's neural interface.
+
+It exists for emergency servicing and normally requires controlled system supervision and gradual decoupling. During the Film One cascade Adrian ultimately uses this hardware to sever the facility-side neural coupling without removing his implant or performing self-surgery.
+
+See `Anomaly_Physics.md` for the locked mechanics and consequences.
 
 ## Personnel Rule
 Prototype One uses a minimal scientific, engineering, and operations staff. They are compartmentalized and do not know about the Protocol. Section managers know more of their own systems but not the complete facility.
 
 ## Adrian Rule
-Adrian Voss has access to every part of Prototype One and is the only human who knows every passage, hidden doorway, concealed lift, crossover, service route, and connection between sectors.
+Adrian Voss has access to every part of Prototype One and is the only human who knows every passage, hidden doorway, concealed lift, crossover, service route, deep-access route, and connection between domains.
 
 ## Descent Rule
-Every major descent removes another layer of familiar human architecture:
+Every major movement deeper removes another layer of familiar human architecture:
 
-**nature → luxury → institution → engineering → containment**
+**nature → luxury → institution → engineering → containment → geology → Vault**
 
-The deeper characters travel, the less Prototype One resembles a residence and the more it resembles machinery built around a problem larger than human comfort.
+The final descent should feel less like traveling through more floors and more like leaving the human facility behind for a destination deliberately isolated inside the mountain.
