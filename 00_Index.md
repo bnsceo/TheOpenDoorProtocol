@@ -27,6 +27,7 @@
 - [Prototype One Visual Architecture Bible](04_World/Prototype_One_Visual_Bible.md)
 - [Facility Geography](04_World/Facility_Levels.md)
 - [Technology & Capability Ledger](04_World/Technology_Capability_Ledger.md)
+- [Prototype One House Technology Stack](04_World/House_Technology_Stack.md)
 - [Technology Reconciliation Audit](04_World/Technology_Reconciliation_Audit.md)
 - [Anomaly Physics](04_World/Anomaly_Physics.md)
 - [Personnel and Compartmentalization](04_World/Personnel_and_Compartmentalization.md)
@@ -70,6 +71,7 @@
 
 ## Current Technology / Capability Locks
 The active inventory is `04_World/Technology_Capability_Ledger.md`.
+The concrete story-facing capability reference is `04_World/House_Technology_Stack.md`.
 The recovered development-history inventory is `04_World/Technology_Reconciliation_Audit.md`; it preserves active, research-only, and legacy/superseded technology separately so "discussed before" is never confused with "currently canon."
 
 Prototype One technology includes:
