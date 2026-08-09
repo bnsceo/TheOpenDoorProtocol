@@ -2,7 +2,7 @@
 
 > **Some doors are meant to stay open. Others should never be found.**
 
-Private development repository for **The Open Door Protocol**, an R-rated psychological thriller / hard-science-fiction feature film and planned franchise.
+Private development repository for **The Open Door Protocol**, an R-rated psychological thriller / hard-science-fiction project being developed novel-first for feature adaptation.
 
 **Prototype One is not a house. The house is only what you are allowed to see.**
 
@@ -20,13 +20,15 @@ Rick and Beto think they have found the jackpot.
 
 They have no idea.
 
-The magnificent residential estate they can see represents only roughly **20% of Prototype One**.
+The residential estate they can see represents only roughly **20% of Prototype One**.
 
-Inside and beneath the mountain lies a vast classified Directorate installation: research sectors, engineering systems, autonomous infrastructure, compartmentalized scientific personnel, hidden circulation networks, and a facility extending approximately **one mile underground**.
+Inside the mountain lies a classified Directorate installation: research sectors, engineering systems, autonomous infrastructure, compartmentalized scientific personnel, hidden circulation networks, and deep containment architecture.
 
 Billionaire Directorate member **Adrian Voss** and his lifelong friend **Marcus** are already inside when Prototype One reports the unauthorized human presence.
 
-And far beneath everything else is the Vault.
+Far below them—approximately **one mile down in the bedrock**—is the Vault.
+
+Rick and Beto do **not** cause what happens next.
 
 ---
 
@@ -44,14 +46,11 @@ It is **integrated into, carved through, and partially buried within the mountai
 
 Its surface architecture combines earth-sheltered contemporary luxury, carved natural stone, monumental glass, restrained Beaux-Arts/Baroque influence, selective Brutalist geometry, water, vegetation and preserved wilderness.
 
-The residential domain is effectively a private resort without ordinary limits: pools and infinity pools, spa and wellness areas, tennis courts, basketball court, gardens, orchards, greenhouses, waterfalls and streams, outdoor dining, terraces, hiking paths, guest pavilions, garages, a major car collection and extensive natural landscape.
-
 The deeper architecture progressively transforms:
 
-**nature → luxury → institution → engineering → containment**
+**nature → luxury → institution → engineering → containment → geology → Vault**
 
 ### The Open Door Paradox
-
 Prototype One does not advertise protection through conventional visible security. The apparent openness is deliberate.
 
 The House observes first. It identifies, predicts, redirects, isolates and deters before escalating.
@@ -62,57 +61,46 @@ The danger begins **after entry**.
 
 ## The Hidden 80%
 
-Prototype One is not a five-level underground bunker.
+Prototype One is **not a hundred-floor underground skyscraper**.
 
-Major designations such as **-10, -20, -30, -50 and -100 are sector/depth markers**, not the only floors. The mountain contains many intermediate levels, isolated modules, laboratories, machinery halls, reservoirs, shafts, service spaces and enormous regions of solid rock.
+Old negative-number level labels have been retired from active story geography because they implied a conventional stacked facility that does not match the locked design.
 
-The facility expands horizontally as well as vertically.
+The current geography is:
 
-### Level -30 — Staff Arrival
+**Residential Domain → Estate Support → Research & Operations → Directorate Infrastructure / Staff Arrival → Deep Containment → Director-only Deep Access → Bedrock Descent → Final Isolation Station → Vault**
 
+The occupied complex spreads laterally through the mountain. After Deep Containment, normal human architecture largely ends.
+
+A restricted shaft/lift then penetrates thousands of feet of mostly solid bedrock. Sparse interlocks and service infrastructure interrupt the rock, but there are no inhabited floors stacked alongside the shaft for most of the descent.
+
+The lift terminates at a final isolation station rather than inside the Vault itself.
+
+### Staff Arrival
 Prototype One operates with a minimal scientific, engineering and operations staff supported by extensive automation.
 
-The workforce does **not** commute through Adrian's residence.
+A dedicated Directorate transit tunnel runs roughly **30 miles horizontally** from a remote terminal into a separate staff-arrival/operations zone inside the mountain.
 
-A dedicated Directorate transit tunnel runs approximately **30 miles underground** from a remote terminal and terminates at the **Level -30 staff arrival and operations hub**.
-
-Scientists and engineers can spend their entire careers working inside Prototype One without ever seeing the residential estate Rick and Beto discover.
+Scientists and engineers can work inside Prototype One without ever seeing Adrian's residential estate.
 
 They are highly compartmentalized.
 
 **They do not know about the Protocol.**
 
-### Adrian's Architecture
-
-Among humans, **Adrian alone knows Prototype One as one complete physical place**.
-
-He has access to every sector and knows every concealed doorway, hidden passage, private elevator, crossover corridor, service route, emergency path and connection between the residential and Directorate domains.
-
-Personnel know only the version of Prototype One required by their clearance.
-
-A wall that appears solid to a scientist may be a doorway to Adrian.
-
-An elevator that appears to terminate may have destinations only Adrian knows exist.
-
-Physical access, however, does not equal absolute authority: Protocol-preservation rules can still supersede Adrian's commands — meaning the House can refuse, warn, withhold cooperation, or go silent, not physically or systemically compel him. See `The_Architects_Ledger.md`.
-
 ---
 
-## Level -100 — The Vault
+## The Vault
 
-Approximately Level -50 marks the end of the normal dense human facility.
+Approximately **one mile beneath the residence**, embedded in deep bedrock, sits the Vault.
 
-Then Prototype One almost disappears.
+It is an isolated scientific containment installation containing a large vacuum-isolated spherical environment and the cryogenic/field-control infrastructure surrounding a comparatively small human-made **Quantum Module**.
 
-A vast geological separation of mostly solid bedrock isolates the deepest installation from the occupied complex above. The descent toward Level -100 is deliberately sparse and profoundly remote.
+The Quantum Module operates at conditions approaching absolute zero and incorporates a controlled ultraviolet pulse.
 
-Approximately **one mile beneath the residence** sits the Vault: an isolated scientific containment installation built around a relatively small human-made **Quantum Module**.
+The Vault is not the Protocol.
 
-The engineering surrounding the module is immense.
+The Quantum Module is not the Protocol.
 
-The module itself is not.
-
-And neither the Vault nor the Quantum Module is the Protocol.
+They are human-built infrastructure around access to something else.
 
 ---
 
@@ -123,6 +111,8 @@ The Protocol is **not God**.
 It is not sentient.
 
 It is not an AI, computer, reactor, energy sphere, portal, creature, supernatural force, the House, the Architect's Ledger, or the Quantum Module.
+
+It does not communicate, choose, punish, escape, or act through intention.
 
 It wants nothing.
 
@@ -142,58 +132,145 @@ Prototype One's governing House intelligence is **The Architect's Ledger**.
 
 It is calm, exact and non-theatrical. It is not the Protocol and is not simply Adrian's servant.
 
-Its highest obligation is enforcement of Protocol-related rules.
+It can warn, refuse, withhold cooperation, control its own systems, or remain silent when rules require it.
 
-The House protects Adrian.
+It cannot physically or systemically compel Adrian.
 
-The House protects the Protocol from Adrian.
+**The House controls itself. Adrian controls Adrian.**
 
-And the House protects Adrian from the Protocol.
+---
+
+## One Director
+
+Only one Director can exist at a time.
+
+This is not merely a technological limitation. It is a founding principle:
+
+> **Knowledge can be duplicated. Memory can be preserved. Judgment cannot be duplicated without changing what judgment is.**
+
+The Directorate does not solve succession by uploading, cloning, backing up, or duplicating Adrian's consciousness.
+
+A memory record can assist succession. It cannot become a second Adrian or a second Director.
+
+---
+
+## Film One Catastrophe — Locked Physics
+
+The catastrophe begins during a routine neural-link maintenance sync while Adrian is significantly fatigued.
+
+The locked causal chain is:
+
+**fatigue → neural timing drift → misclassification → automatic compensation → superconducting field-control oscillation → cross-system feedback → containment escalation → Adrian impairment / head injury / manual overcorrection → solitary descent → Vault reversal → manual neural disconnect → restraint → stabilization**
+
+Rick and Beto are witnesses, not causes.
+
+No villain or sabotage is required.
+
+### Midpoint
+Adrian requests a deeper corrective action and, for the first time at this level of consequence, **the House refuses** because the requested action would violate containment tolerance.
+
+At the same causal moment upstairs, containment changes and Rick/Beto experience the estate withdrawing access and compartmentalizing them.
+
+One event. Two readings.
+
+### Vault Reversal
+Adrian reaches the Vault expecting the deepest system to be failing.
+
+Instead, Protocol storage, the Quantum Module and the deepest reference environment are comparatively stable.
+
+The instability grows outward through the **human-built interpretation and control architecture**, which has been repeatedly correcting a condition it misclassified as error.
+
+### Climax
+Adrian realizes his neural interface remains one active feedback path.
+
+He does **not** remove his implant and does not perform self-surgery.
+
+At a protected facility-side manual neural isolation point, he physically severs the live coupling between his implant and Prototype One.
+
+The disconnect is dangerous because normal decoupling is gradual and supervised. The House can warn Adrian; it cannot stop him.
+
+Conditions initially appear to worsen.
+
+Adrian does not reconnect or issue another correction.
+
+**Restraint is the climax.**
+
+Without Adrian's unstable timing stream and further manual intervention reinforcing the loop, oscillation begins to decay and Prototype One stabilizes progressively.
+
+The cost is real: Adrian's seamless private House channel does **not** simply return to its former state afterward.
+
+See `04_World/Anomaly_Physics.md` for the locked full mechanics.
+
+---
+
+## Marcus / Rick / Beto Above
+
+After lockdown cuts Marcus off from Adrian, Marcus becomes compartmentalized with Rick and Beto in an upper safe area whose environmental systems slowly degrade as power and priority move toward critical containment below.
+
+Marcus can mitigate the local problem and buy time but cannot repair the Director-level cascade.
+
+Beto is first to recognize that continuing to force access may make their situation worse and chooses to help Marcus. Rick remains more suspicious.
+
+To secure their cooperation, Marcus tells them a limited truth he had no authority to disclose: **they have been watched since entering the property.**
+
+Their full recovery only arrives after Adrian resolves the deeper cascade.
 
 ---
 
 ## Principal Characters
 
 ### Adrian Voss
-Billionaire Directorate member, resident and custodian of Prototype One. The only human who knows its complete physical architecture and the only current user of its advanced neural link.
+Billionaire Directorate member, resident and custodian of Prototype One. The only human who knows its complete physical architecture and the only current user of its advanced neural link. Audience intent: viewers should understand why they would want his extraordinary life before they understand its burden.
 
 ### Marcus
-Adrian's lifelong friend dating back to middle school. Marcus knew Adrian before the Directorate, before Prototype One and before the burden of access transformed his life.
+Adrian's lifelong friend dating back to middle school. He sees Adrian as a person before he sees the Director. Audience intent: the most relatable human calibration point.
 
 ### Richard “Rick” Hale — 51
-Cautious, financially stable and caught in a midlife crisis. One of the two ordinary men whose wrong turn opens the story.
+Cautious, financially stable and caught in a midlife crisis. Audience intent: viewers should question his decisions without being instructed to hate him.
 
 ### Alberto “Beto” Morales — 45
-Rick's longtime friend. Observant, curious and faster to test patterns. **Beto** is his normal nickname; **Tito** is an older family/close-friend nickname.
+Rick's longtime friend. Observant, curious and faster to test patterns. Audience intent: viewers should actively root for him.
 
 ### La Doña
-An older Latina woman associated with Prototype One. Highly intuitive and perceptive without being supernatural. Her deeper biography and precise place within the story remain intentionally under development.
+An older Latina woman associated with Prototype One. Highly intuitive and perceptive without being supernatural; funny without trying. Audience intent: viewers should fall in love with her. Her exact Film One catastrophe placement remains under development and is not yet locked.
 
 ---
 
-## The Directorate
+## Villain Misdirection
 
-The Directorate is an ancient, highly compartmentalized institution operating beyond ordinary public understanding.
+Film One should make the audience suspect that **someone** is responsible—potentially Adrian, the House, Directorate sabotage, or the Protocol itself.
 
-Its governing principle:
+There is no hidden villain required to explain the catastrophe.
 
-> **Observe • Understand • Preserve**
+The story must never cheat to manufacture that suspicion. On rewatch, every apparently sinister event must remain consistent with established people and systems behaving according to their rules under incomplete information.
 
-Prototype One is one Directorate facility. It is not the Directorate itself.
+The intended reversal is:
+
+**“Someone is doing this.”**
+
+becoming
+
+**“Nobody was doing this. We were looking for intention inside causality.”**
 
 ---
 
-## Film Identity
+## Ending Shape
 
-- **Format:** Feature Film #1 of a planned trilogy
-- **Rating target:** R
-- **Genre:** Psychological Thriller / Hard Sci-Fi
-- **Primary setting:** Prototype One
-- **Supernatural explanation:** None
-- **Core experience:** discovery → temptation → observation → containment → revelation
-- **Film 1 destination:** the Vault and a destabilizing Protocol anomaly
+The immediate catastrophe resolves first.
 
-The extraordinary technology is fictional. Real scientific concepts are used as inspiration and grounding, not presented as proof that the fictional systems exist in reality.
+Prototype One stabilizes.
+
+Rick and Beto's immediate story closes.
+
+Marcus and Adrian receive an aftermath beat.
+
+Only then does Directorate monitoring complete its classification:
+
+**PROTOCOL ANOMALY DETECTED.**
+
+**PROTOCOL ANOMALY ACCEPTED.**
+
+This does not mean the Protocol accepted anything. It is a human system classification: an observed deviation is recorded/preserved as an anomaly rather than automatically forced back toward the inherited baseline.
 
 ---
 
@@ -207,6 +284,7 @@ The extraordinary technology is fictional. Real scientific concepts are used as 
 | `03_Glossary.md` | Controlled terminology |
 | `03_Character_Bibles/` | Character canon and development |
 | `04_World/` | Prototype One, Directorate, Protocol and technology |
+| `04_World/Anomaly_Physics.md` | Locked Film One catastrophe mechanics |
 | `05_Themes/` | Thematic/philosophical framework |
 | `06_Research/` | Real-world inspiration and research boundaries |
 | `07_Revelation_Map/` | Audience-information sequencing |
@@ -214,16 +292,6 @@ The extraordinary technology is fictional. Real scientific concepts are used as 
 | `09_Screenplay/` | Treatment, sequence outline, scene ledger and screenplay |
 | `10_Archive/` | Superseded concepts and conflict records |
 | `11_Visual_Development/` | Prototype One visual development and concept imagery |
-
-### Key Prototype One Documents
-
-- `04_World/Prototype_One.md`
-- `04_World/Prototype_One_Visual_Bible.md`
-- `04_World/Facility_Levels.md`
-- `04_World/Personnel_and_Compartmentalization.md`
-- `04_World/The_Architects_Ledger.md`
-
----
 
 ## Canon Authority
 
@@ -233,21 +301,21 @@ When documents conflict, the higher-authority source wins:
 2. `02_Structural_Canon.md`
 3. Character and World Bibles
 4. Revelation Map / Film Language Bible
-5. Screenplay development files
+5. Novel and screenplay development files
 6. Research notes
 7. Archive
 
-New concepts that contradict Hard Canon are proposed revisions until explicitly approved. Archived material is not active canon unless restored.
+The novel is downstream of canon. Drafting may discover better ideas, but a new idea does not become canon simply because it appears in continuous prose.
 
 ---
 
 ## Current Development State
 
-The Prototype One architectural/world model has been reconciled into the primary canon and story-control documents.
+The core Film One causal architecture, House authority boundary, one-Director principle, Marcus/Rick/Beto upper-containment function, bedrock Vault geography, anomaly physics, Vault reversal, and neural-disconnect/restraint climax are now locked.
 
-The long-form screenplay predates portions of the newest Prototype One architecture and therefore requires continuing scene-level continuity reconciliation. Legacy screenplay wording does **not** override newer Hard Canon.
+Still open for dedicated development: **La Doña's exact placement**, the final ten minutes as fully written scenes, and later prose-level execution.
 
-Visual development currently explores both the apparent residential estate and the full mountain sectional concept.
+Legacy treatment/screenplay wording that predates these locks does **not** override current Hard Canon.
 
 ---
 
@@ -255,4 +323,4 @@ Visual development currently explores both the apparent residential estate and t
 
 **Private creative-development repository.**
 
-Not open source. Not a public collaborative project. Story material, world-building, screenplay development, character work and visual-development assets are maintained here for private development of **The Open Door Protocol**.
+Not open source. Not a public collaborative project. Story material, world-building, novel/screenplay development, character work and visual-development assets are maintained here for private development of **The Open Door Protocol**.
