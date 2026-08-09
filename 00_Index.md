@@ -27,6 +27,7 @@
 - [Prototype One Visual Architecture Bible](04_World/Prototype_One_Visual_Bible.md)
 - [Facility Geography](04_World/Facility_Levels.md)
 - [Technology & Capability Ledger](04_World/Technology_Capability_Ledger.md)
+- [Technology Reconciliation Audit](04_World/Technology_Reconciliation_Audit.md)
 - [Anomaly Physics](04_World/Anomaly_Physics.md)
 - [Personnel and Compartmentalization](04_World/Personnel_and_Compartmentalization.md)
 - [The Protocol](04_World/The_Protocol.md)
@@ -68,7 +69,8 @@
 - Film One anomaly physics and the neural-disconnect climax are locked in `04_World/Anomaly_Physics.md`.
 
 ## Current Technology / Capability Locks
-The comprehensive inventory is `04_World/Technology_Capability_Ledger.md`.
+The active inventory is `04_World/Technology_Capability_Ledger.md`.
+The recovered development-history inventory is `04_World/Technology_Reconciliation_Audit.md`; it preserves active, research-only, and legacy/superseded technology separately so "discussed before" is never confused with "currently canon."
 
 Prototype One technology includes:
 - Architect's Ledger facility intelligence;
@@ -79,10 +81,11 @@ Prototype One technology includes:
 - fictional directed-energy deterrence;
 - RF sensing/environmental reconstruction (radio/Wi-Fi-like signals used "like a camera" at the fictional capability level);
 - distributed environmental/behavioral sensing;
+- multi-layer identity/access confidence;
 - biological trace analysis including urine/saliva/blood/skin-cell pathways when actual samples enter controlled systems;
 - network exploitation of accessible connected systems;
 - concealed architectural automation/routing;
-- precision internal environmental control;
+- precision internal environmental control and fail-safe/degraded modes;
 - ultra-high-vacuum and cryogenic engineering;
 - superconducting field-control architecture;
 - the human-built ultra-cold Quantum Module with controlled ultraviolet pulse;
