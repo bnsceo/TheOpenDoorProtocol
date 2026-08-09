@@ -17,6 +17,22 @@ The residential domain functions as an unlimited-resource private resort and may
 ## Open-Door Security Philosophy
 The House is an open-door paradox: it can appear accessible while controlling meaningful variables after a person crosses into its domain. Visible locks, guards, cameras, gates, and conventional perimeter defenses are intentionally deemphasized. From the discoverers' perspective there is no obvious conventional front door.
 
+The embedded security environment can combine directional communication/deterrence, RF sensing, biological trace analysis, network exploitation, concealed architectural routing, and environmental control. See `Security_Systems.md` and `Technology_Capability_Ledger.md`.
+
+## House Intelligence / Architect's Ledger
+Prototype One is governed by the Architect's Ledger, a facility-scale AI/system intelligence distinct from the Protocol.
+
+It coordinates access, routing, containment, resource priority, environmental systems, sensing, and rule-bound security behavior. It can warn, refuse, withhold cooperation, go silent, and control Prototype One's own systems.
+
+It cannot physically or systemically compel Adrian himself. The boundary remains:
+
+**The House controls itself. Adrian controls Adrian.**
+
+## Holographic / Spatial Information Environment
+Authorized workspaces can use advanced holographic/spatial information displays. These are human-built interfaces, not manifestations of the Protocol.
+
+La Doña's established visual behavior belongs here: she can walk directly through Adrian's active projected information carrying hot tea or food, treating the display as simply "those lights." The interface can shift, occlude, or recompose around her without implying supernatural technology or special clearance.
+
 ## Staff Separation
 Prototype One has a minimal scientific, engineering, and operations workforce. Staff do not normally approach or pass through the residence.
 
@@ -45,10 +61,30 @@ The 30-mile staff-transit tunnel is a separate horizontal circulation system and
 ## The Vault
 The Vault is approximately **one mile beneath the residence**, physically embedded in deep bedrock and profoundly isolated from normal Prototype One activity.
 
-It contains the large vacuum/cryogenic/field-control infrastructure surrounding a comparatively small human-built Quantum Module. Neither the Vault nor the Quantum Module is the Protocol itself.
+It contains large vacuum-isolated containment structures, cryogenic systems, superconducting field-control architecture, thermal and pressure management, and a comparatively small human-built Quantum Module.
+
+The Quantum Module operates at conditions approaching absolute zero and uses a controlled ultraviolet pulse as part of its operation.
+
+Neither the Vault nor the Quantum Module is the Protocol itself.
+
+## Superconducting Field-Control Architecture
+Advanced superconducting systems maintain the precise field environment around the Quantum Module/interface stack. High-current superconducting magnet concepts, including REBCO-class materials as real-world inspiration, can inform the fictional engineering language.
+
+Film One's feedback cascade reaches this field-control layer when the neural-link timing system auto-compensates for Adrian's fatigue-driven latency drift. This is a systems-control failure, not proof that strong magnets automatically produce wormholes, teleportation, or time travel.
+
+See `Anomaly_Physics.md`.
+
+## Off-Grid Energy
+Prototype One is designed to operate independently of ordinary public utility infrastructure.
+
+Its primary energy architecture belongs to the Directorate's advanced off-grid technology base. In-universe, that energy lineage includes a **fictional lost/withheld Tesla-derived technology** associated with Nikola Tesla research that was never publicly released in this alternate-history setting.
+
+The exact mechanism is intentionally unspecified. The system is not narratively infinite or consequence-free: deep containment can demand enormous power, resource priority can shift, and upper systems can be temporarily starved during a crisis.
+
+This fictional lineage is not a real-world historical claim.
 
 ## Relationship to Adrian
-Adrian resides here and has privileged authority, but Protocol-bound rules can supersede his commands — meaning the House can refuse, warn, withhold cooperation, or go silent when a command conflicts with those rules. This is authority to not comply, never authority to physically or systemically compel Adrian. See `The_Architects_Ledger.md`.
+Adrian resides here and has privileged authority, but Protocol-bound rules can supersede his commands — meaning the House can refuse, warn, withhold cooperation, or go silent when a command conflicts with those rules. This is authority to not comply, never authority to physically or systemically compel Adrian.
 
 Physically, **Adrian has access to every part of Prototype One and is the only human who knows the complete architecture**. He knows every concealed doorway, hidden passage, crossover corridor, private elevator, service route, emergency path, and connection between the residential, Directorate, containment, and deep-access domains.
 
@@ -66,6 +102,16 @@ Prototype One observes first. It identifies, predicts, redirects, isolates, and 
 
 Containment behavior during the Film One cascade is not punishment directed at Rick and Beto. Access withdrawal, routing changes, and compartmentalization are consequences of the facility entering a more conservative operating state while system confidence degrades.
 
+## Strategic Capability Boundary
+Prototype One can dominate its own built environment and local technical domain, but Directorate-scale strategic capabilities remain separate.
+
+Regional weather manipulation, rain/drought influence, lightning-related effects, and geophysical/seismic manipulation belong to distributed Directorate infrastructure rather than routine House operation.
+
+## Research-Only Boundary
+Quantum-vacuum/zero-point-energy interaction, wormholes, teleportation, and literal time travel have been discussed as possible future research directions but are **not active current Prototype One capabilities**.
+
+Film One's chronology effects are neural/interface sequencing failure rather than time travel.
+
 ## Story Function
 Prototype One begins as the central mystery, then becomes the shell around the deeper mystery. The audience first experiences an impossible billionaire estate, then learns that the residence is only a fraction of a far larger institution, and finally discovers that even the Directorate complex is merely human architecture surrounding the deeper Protocol problem.
 
@@ -79,3 +125,5 @@ See also:
 - `Personnel_and_Compartmentalization.md`
 - `Prototype_One_Visual_Bible.md`
 - `The_Architects_Ledger.md`
+- `Security_Systems.md`
+- `Technology_Capability_Ledger.md`
