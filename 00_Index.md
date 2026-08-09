@@ -26,6 +26,7 @@
 - [Prototype One](04_World/Prototype_One.md)
 - [Prototype One Visual Architecture Bible](04_World/Prototype_One_Visual_Bible.md)
 - [Facility Geography](04_World/Facility_Levels.md)
+- [Technology & Capability Ledger](04_World/Technology_Capability_Ledger.md)
 - [Anomaly Physics](04_World/Anomaly_Physics.md)
 - [Personnel and Compartmentalization](04_World/Personnel_and_Compartmentalization.md)
 - [The Protocol](04_World/The_Protocol.md)
@@ -65,6 +66,31 @@
 - Adrian alone knows every passage, hidden doorway, and physical route through Prototype One.
 - The Vault is approximately **one mile beneath the residence, embedded in bedrock**, with most of that vertical distance consisting of solid mountain rather than occupied floors.
 - Film One anomaly physics and the neural-disconnect climax are locked in `04_World/Anomaly_Physics.md`.
+
+## Current Technology / Capability Locks
+The comprehensive inventory is `04_World/Technology_Capability_Ledger.md`.
+
+Prototype One technology includes:
+- Architect's Ledger facility intelligence;
+- Adrian's unique Director neural interface and manual facility-side isolation point;
+- holographic/spatial information interfaces;
+- directional acoustic communication;
+- microwave-auditory-effect-inspired localized systems;
+- fictional directed-energy deterrence;
+- RF sensing/environmental reconstruction (radio/Wi-Fi-like signals used "like a camera" at the fictional capability level);
+- distributed environmental/behavioral sensing;
+- biological trace analysis including urine/saliva/blood/skin-cell pathways when actual samples enter controlled systems;
+- network exploitation of accessible connected systems;
+- concealed architectural automation/routing;
+- precision internal environmental control;
+- ultra-high-vacuum and cryogenic engineering;
+- superconducting field-control architecture;
+- the human-built ultra-cold Quantum Module with controlled ultraviolet pulse;
+- off-grid Directorate energy architecture including a fictional lost/withheld Tesla-derived lineage.
+
+Directorate-scale capabilities additionally include classified satellite/distributed infrastructure and fictional strategic environmental manipulation involving weather, rain/drought, lightning-related effects, and geophysical/seismic phenomena.
+
+Research-only concepts — **not current Film One capabilities** — include quantum-vacuum/zero-point-energy interaction, spacetime manipulation, wormholes, teleportation, and literal time travel. Film One's chronology disturbance remains neural/interface sequencing failure.
 
 ## Working Rule
 Any new idea that contradicts Hard Canon should be recorded as a proposed revision rather than silently inserted into downstream files.
